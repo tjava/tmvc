@@ -1,0 +1,22 @@
+{
+    "name": "tmvc/framework",
+    "description": "A tiny PHP 8.5 MVC starter for HTML pages and JSON APIs.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.5",
+        "ext-pdo": "*",
+        "twig/twig": "^3.24"
+    },
+    "autoload": {
+        "psr-4": {
+             "Core\\": "Core/",
+             "App\\": "App/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.5.6"
+        }
+    }
+}

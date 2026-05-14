@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Server error{% endblock %}
+
+{% block body %}
+    <h1>Server error</h1>
+    <p>Something went wrong.</p>
+
+    {% if exception %}
+        <pre>{{ exception.message }}</pre>
+    {% endif %}
+{% endblock %}

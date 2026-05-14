@@ -1,0 +1,7 @@
+.git
+.env
+vendor
+storage/logs/*
+storage/cache/views/*
+!storage/logs/.keep
+!storage/cache/views/.keep

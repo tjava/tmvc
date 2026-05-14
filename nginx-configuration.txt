@@ -1,0 +1,5 @@
+# Point root to the project's public directory.
+
+location / {
+    try_files $uri $uri/ /index.php?$query_string;
+}
